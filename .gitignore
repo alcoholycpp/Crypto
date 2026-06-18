@@ -1,0 +1,4 @@
+bin/
+slop/
+*.o
+*.exe
