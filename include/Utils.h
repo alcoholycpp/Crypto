@@ -33,3 +33,16 @@ namespace bitutils{
 
     
 }
+
+
+
+std::mt19937& Rng();
+void RandBytes(uint8_t* buf, int n);
+void XorBufs(uint8_t* dst, const uint8_t* a, const uint8_t* b, int n);
+int DotProduct(const uint8_t* a, const uint8_t* b, int n);
+double ChiSquared(const int* hist, int n);
+double Chi2pvalue(double chi2, int df = 255);
+std::string ScoreBar(double score, int width = 30);
+std::string VerdictStr(double score);
+
+
